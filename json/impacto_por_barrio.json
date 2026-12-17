@@ -1,0 +1,308 @@
+{
+  "informe": "impacto_por_barrio",
+  "motor_origen": "mysql",
+  "generado": "2026-12-17",
+  "datos_sinteticos": true,
+  "barrios": {
+    "Centro": {
+      "intercambios": 132,
+      "kg": 825.94,
+      "co2_kg": 2514.32,
+      "ahorro_eur": 6180.06,
+      "categorias": [
+        {
+          "categoria": "Alimentos",
+          "intercambios": 51,
+          "kg": 299.01,
+          "co2_kg": 747.51,
+          "ahorro_eur": 2185.6
+        },
+        {
+          "categoria": "Herramientas",
+          "intercambios": 7,
+          "kg": 49.68,
+          "co2_kg": 149.04,
+          "ahorro_eur": 240.44
+        },
+        {
+          "categoria": "Informática",
+          "intercambios": 12,
+          "kg": 62.9,
+          "co2_kg": 503.2,
+          "ahorro_eur": 610.25
+        },
+        {
+          "categoria": "Libros de texto",
+          "intercambios": 27,
+          "kg": 181.02,
+          "co2_kg": 217.21,
+          "ahorro_eur": 1430.65
+        },
+        {
+          "categoria": "Mobiliario",
+          "intercambios": 17,
+          "kg": 119.67,
+          "co2_kg": 215.4,
+          "ahorro_eur": 853.01
+        },
+        {
+          "categoria": "Ropa",
+          "intercambios": 18,
+          "kg": 113.66,
+          "co2_kg": 681.96,
+          "ahorro_eur": 860.11
+        }
+      ]
+    },
+    "El Parque": {
+      "intercambios": 122,
+      "kg": 760.81,
+      "co2_kg": 2437.8,
+      "ahorro_eur": 5837.38,
+      "categorias": [
+        {
+          "categoria": "Alimentos",
+          "intercambios": 46,
+          "kg": 302.83,
+          "co2_kg": 757.09,
+          "ahorro_eur": 2447.76
+        },
+        {
+          "categoria": "Herramientas",
+          "intercambios": 10,
+          "kg": 69.15,
+          "co2_kg": 207.45,
+          "ahorro_eur": 414.45
+        },
+        {
+          "categoria": "Informática",
+          "intercambios": 12,
+          "kg": 76.4,
+          "co2_kg": 611.2,
+          "ahorro_eur": 480.83
+        },
+        {
+          "categoria": "Libros de texto",
+          "intercambios": 22,
+          "kg": 130.55,
+          "co2_kg": 156.63,
+          "ahorro_eur": 1019.56
+        },
+        {
+          "categoria": "Mobiliario",
+          "intercambios": 12,
+          "kg": 91.87,
+          "co2_kg": 165.37,
+          "ahorro_eur": 400.18
+        },
+        {
+          "categoria": "Ropa",
+          "intercambios": 20,
+          "kg": 90.01,
+          "co2_kg": 540.06,
+          "ahorro_eur": 1074.6
+        }
+      ]
+    },
+    "La Estación": {
+      "intercambios": 128,
+      "kg": 806.66,
+      "co2_kg": 2762.15,
+      "ahorro_eur": 5628.14,
+      "categorias": [
+        {
+          "categoria": "Alimentos",
+          "intercambios": 52,
+          "kg": 318.25,
+          "co2_kg": 795.6,
+          "ahorro_eur": 2123.58
+        },
+        {
+          "categoria": "Herramientas",
+          "intercambios": 10,
+          "kg": 64.02,
+          "co2_kg": 192.06,
+          "ahorro_eur": 418.94
+        },
+        {
+          "categoria": "Informática",
+          "intercambios": 13,
+          "kg": 82.24,
+          "co2_kg": 657.92,
+          "ahorro_eur": 660.84
+        },
+        {
+          "categoria": "Libros de texto",
+          "intercambios": 24,
+          "kg": 161.32,
+          "co2_kg": 193.59,
+          "ahorro_eur": 1257.68
+        },
+        {
+          "categoria": "Mobiliario",
+          "intercambios": 6,
+          "kg": 38.57,
+          "co2_kg": 69.42,
+          "ahorro_eur": 283.03
+        },
+        {
+          "categoria": "Ropa",
+          "intercambios": 23,
+          "kg": 142.26,
+          "co2_kg": 853.56,
+          "ahorro_eur": 884.07
+        }
+      ]
+    },
+    "Las Flores": {
+      "intercambios": 118,
+      "kg": 758.41,
+      "co2_kg": 2745.64,
+      "ahorro_eur": 5694.82,
+      "categorias": [
+        {
+          "categoria": "Alimentos",
+          "intercambios": 38,
+          "kg": 236.92,
+          "co2_kg": 592.31,
+          "ahorro_eur": 1567.69
+        },
+        {
+          "categoria": "Herramientas",
+          "intercambios": 7,
+          "kg": 43.5,
+          "co2_kg": 130.5,
+          "ahorro_eur": 410.1
+        },
+        {
+          "categoria": "Informática",
+          "intercambios": 14,
+          "kg": 99.98,
+          "co2_kg": 799.84,
+          "ahorro_eur": 748.14
+        },
+        {
+          "categoria": "Libros de texto",
+          "intercambios": 26,
+          "kg": 175.69,
+          "co2_kg": 210.79,
+          "ahorro_eur": 1233.33
+        },
+        {
+          "categoria": "Mobiliario",
+          "intercambios": 10,
+          "kg": 48.03,
+          "co2_kg": 86.46,
+          "ahorro_eur": 488.97
+        },
+        {
+          "categoria": "Ropa",
+          "intercambios": 23,
+          "kg": 154.29,
+          "co2_kg": 925.74,
+          "ahorro_eur": 1246.59
+        }
+      ]
+    },
+    "Norte": {
+      "intercambios": 123,
+      "kg": 797.16,
+      "co2_kg": 2816.88,
+      "ahorro_eur": 5599.91,
+      "categorias": [
+        {
+          "categoria": "Alimentos",
+          "intercambios": 33,
+          "kg": 232.91,
+          "co2_kg": 582.3,
+          "ahorro_eur": 1291.4
+        },
+        {
+          "categoria": "Herramientas",
+          "intercambios": 14,
+          "kg": 92.59,
+          "co2_kg": 277.77,
+          "ahorro_eur": 735.92
+        },
+        {
+          "categoria": "Informática",
+          "intercambios": 13,
+          "kg": 80.46,
+          "co2_kg": 643.68,
+          "ahorro_eur": 551.13
+        },
+        {
+          "categoria": "Libros de texto",
+          "intercambios": 26,
+          "kg": 158.11,
+          "co2_kg": 189.73,
+          "ahorro_eur": 1209.92
+        },
+        {
+          "categoria": "Mobiliario",
+          "intercambios": 11,
+          "kg": 65.51,
+          "co2_kg": 117.92,
+          "ahorro_eur": 366.7
+        },
+        {
+          "categoria": "Ropa",
+          "intercambios": 26,
+          "kg": 167.58,
+          "co2_kg": 1005.48,
+          "ahorro_eur": 1444.84
+        }
+      ]
+    },
+    "San José": {
+      "intercambios": 145,
+      "kg": 970.13,
+      "co2_kg": 3090.78,
+      "ahorro_eur": 6239.06,
+      "categorias": [
+        {
+          "categoria": "Alimentos",
+          "intercambios": 54,
+          "kg": 353.47,
+          "co2_kg": 883.66,
+          "ahorro_eur": 2385.49
+        },
+        {
+          "categoria": "Herramientas",
+          "intercambios": 19,
+          "kg": 115.66,
+          "co2_kg": 346.98,
+          "ahorro_eur": 743.36
+        },
+        {
+          "categoria": "Informática",
+          "intercambios": 13,
+          "kg": 78.41,
+          "co2_kg": 627.28,
+          "ahorro_eur": 459.62
+        },
+        {
+          "categoria": "Libros de texto",
+          "intercambios": 24,
+          "kg": 164.54,
+          "co2_kg": 197.45,
+          "ahorro_eur": 1297.42
+        },
+        {
+          "categoria": "Mobiliario",
+          "intercambios": 16,
+          "kg": 122.12,
+          "co2_kg": 219.83,
+          "ahorro_eur": 467.36
+        },
+        {
+          "categoria": "Ropa",
+          "intercambios": 19,
+          "kg": 135.93,
+          "co2_kg": 815.58,
+          "ahorro_eur": 885.81
+        }
+      ]
+    }
+  }
+}

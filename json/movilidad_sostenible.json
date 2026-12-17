@@ -1,0 +1,36 @@
+{
+  "informe": "movilidad_sostenible",
+  "motor_origen": "mariadb",
+  "generado": "2026-12-17",
+  "datos_sinteticos": true,
+  "modos": [
+    {
+      "modo": "A pie",
+      "trayectos": 357,
+      "km": 922.39,
+      "duracion_media_min": 34.5,
+      "co2_ahorrado_kg": 156.8
+    },
+    {
+      "modo": "Bicicleta",
+      "trayectos": 196,
+      "km": 534.05,
+      "duracion_media_min": 11.7,
+      "co2_ahorrado_kg": 90.85
+    },
+    {
+      "modo": "Transporte Público",
+      "trayectos": 150,
+      "km": 375.17,
+      "duracion_media_min": 9.4,
+      "co2_ahorrado_kg": 37.6
+    },
+    {
+      "modo": "Coche Compartido",
+      "trayectos": 65,
+      "km": 163.69,
+      "duracion_media_min": 6.9,
+      "co2_ahorrado_kg": 13.13
+    }
+  ]
+}

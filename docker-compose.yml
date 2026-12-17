@@ -1,0 +1,21 @@
+services:
+  mysql:
+    build: ./docker/mysql
+    container_name: bc_mysql
+    ports: ["3307:3306"]
+    volumes: ["bc_mysql_data:/var/lib/mysql"]
+  postgres:
+    build: ./docker/postgres
+    container_name: bc_postgres
+    ports: ["5433:5432"]
+    volumes: ["bc_postgres_data:/var/lib/postgresql/data"]
+  mariadb:
+    build: ./docker/mariadb
+    container_name: bc_mariadb
+    ports: ["3308:3306"]
+    volumes: ["bc_mariadb_data:/var/lib/mysql"]
+
+volumes:
+  bc_mysql_data:
+  bc_postgres_data:
+  bc_mariadb_data:

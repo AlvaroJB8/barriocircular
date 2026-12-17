@@ -1,0 +1,122 @@
+erDiagram
+    BARRIOS ||--o{ METRICAS_IMPACTO : "id_barrio"
+    CATEGORIAS ||--o{ METRICAS_IMPACTO : "id_categoria"
+    BARRIOS ||--o{ PUNTOS_RECOGIDA : "id_barrio"
+    BARRIOS ||--o{ USUARIOS : "id_barrio"
+    USUARIOS ||--o{ ARTICULOS : "id_donante"
+    CATEGORIAS ||--o{ ARTICULOS : "id_categoria"
+    PUNTOS_RECOGIDA ||--o{ ARTICULOS : "id_punto"
+    USUARIOS ||--o{ EVENTOS_SENSORES_APP : "id_usuario"
+    PUNTOS_RECOGIDA ||--o{ EVENTOS_SENSORES_APP : "id_punto"
+    ARTICULOS ||--o{ RESERVAS : "id_articulo"
+    USUARIOS ||--o{ RESERVAS : "id_receptor"
+    RESERVAS ||--o| TRANSACCIONES_INTERCAMBIO : "id_reserva"
+    TRANSACCIONES_INTERCAMBIO ||--o{ DESPLAZAMIENTOS_SOSTENIBLES : "id_transaccion"
+    USUARIOS ||--o{ DESPLAZAMIENTOS_SOSTENIBLES : "id_usuario"
+    TRANSACCIONES_INTERCAMBIO ||--o{ VALORACIONES : "id_transaccion"
+    USUARIOS ||--o{ VALORACIONES : "id_evaluador"
+    BARRIOS {
+        int id_barrio PK
+        varchar nombre UK
+        varchar codigo_postal
+        int poblacion_estimada
+        decimal superficie_km2
+        decimal indice_vulnerabilidad
+    }
+    CATEGORIAS {
+        int id_categoria PK
+        varchar nombre_categoria UK
+        varchar descripcion
+        decimal factor_co2_kg
+        boolean es_perecedero
+    }
+    METRICAS_IMPACTO {
+        int id_metrica PK
+        int id_barrio FK
+        int id_categoria FK
+        date fecha_registro
+        int total_intercambios
+        decimal kg_reutilizados
+        decimal co2_total_evitado_kg
+        decimal ahorro_total_eur
+    }
+    PUNTOS_RECOGIDA {
+        int id_punto PK
+        int id_barrio FK
+        varchar nombre_punto
+        varchar tipo_punto
+        varchar direccion
+        decimal latitud
+        decimal longitud
+        int capacidad_maxima
+        boolean activo
+    }
+    USUARIOS {
+        int id_usuario PK
+        int id_barrio FK
+        varchar nombre_completo
+        varchar email UK
+        varchar telefono
+        varchar rol
+        date fecha_registro
+        int puntos_verdes
+        boolean verificado
+    }
+    ARTICULOS {
+        int id_articulo PK
+        int id_donante FK
+        int id_categoria FK
+        int id_punto FK
+        varchar codigo_lote UK
+        varchar titulo
+        text descripcion
+        decimal peso_kg
+        decimal valor_estimado_eur
+        varchar estado_conservacion
+        varchar estado_publicacion
+        datetime fecha_publicacion
+        datetime fecha_limite
+    }
+    EVENTOS_SENSORES_APP {
+        int id_evento PK
+        int id_usuario FK
+        int id_punto FK
+        varchar tipo_evento
+        varchar dispositivo
+        int latencia_ms
+        datetime fecha_evento
+    }
+    RESERVAS {
+        int id_reserva PK
+        int id_articulo FK
+        int id_receptor FK
+        datetime fecha_reserva
+        varchar estado_reserva
+        int tiempo_respuesta_min
+    }
+    TRANSACCIONES_INTERCAMBIO {
+        int id_transaccion PK
+        int id_reserva FK
+        datetime fecha_entrega
+        varchar codigo_verificacion
+        decimal ahorro_economico_eur
+        decimal co2_evitado_kg
+        boolean incidencia_reportada
+    }
+    DESPLAZAMIENTOS_SOSTENIBLES {
+        int id_desplazamiento PK
+        int id_transaccion FK
+        int id_usuario FK
+        varchar modo_transporte
+        decimal distancia_km
+        int duracion_min
+        decimal co2_ahorrado_transporte_kg
+    }
+    VALORACIONES {
+        int id_valoracion PK
+        int id_transaccion FK
+        int id_evaluador FK
+        int puntuacion
+        text comentario
+        datetime fecha_valoracion
+    }

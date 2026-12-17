@@ -1,0 +1,94 @@
+{
+  "informe": "diagnostico_reservas",
+  "motor_origen": "postgres",
+  "generado": "2026-12-17",
+  "datos_sinteticos": true,
+  "total_reservas": 965,
+  "tasa_fallo_global_pct": 20.4,
+  "por_franja": [
+    {
+      "dia": "lunes",
+      "franja": "mañana",
+      "reservas": 65,
+      "tasa_fallo_pct": 15.4
+    },
+    {
+      "dia": "lunes",
+      "franja": "tarde",
+      "reservas": 48,
+      "tasa_fallo_pct": 8.3
+    },
+    {
+      "dia": "martes",
+      "franja": "mañana",
+      "reservas": 66,
+      "tasa_fallo_pct": 25.8
+    },
+    {
+      "dia": "martes",
+      "franja": "tarde",
+      "reservas": 73,
+      "tasa_fallo_pct": 16.4
+    },
+    {
+      "dia": "miércoles",
+      "franja": "mañana",
+      "reservas": 105,
+      "tasa_fallo_pct": 21.0
+    },
+    {
+      "dia": "miércoles",
+      "franja": "tarde",
+      "reservas": 63,
+      "tasa_fallo_pct": 19.0
+    },
+    {
+      "dia": "jueves",
+      "franja": "mañana",
+      "reservas": 84,
+      "tasa_fallo_pct": 21.4
+    },
+    {
+      "dia": "jueves",
+      "franja": "tarde",
+      "reservas": 50,
+      "tasa_fallo_pct": 20.0
+    },
+    {
+      "dia": "viernes",
+      "franja": "mañana",
+      "reservas": 93,
+      "tasa_fallo_pct": 21.5
+    },
+    {
+      "dia": "viernes",
+      "franja": "tarde",
+      "reservas": 47,
+      "tasa_fallo_pct": 57.4
+    },
+    {
+      "dia": "sábado",
+      "franja": "mañana",
+      "reservas": 89,
+      "tasa_fallo_pct": 19.1
+    },
+    {
+      "dia": "sábado",
+      "franja": "tarde",
+      "reservas": 62,
+      "tasa_fallo_pct": 14.5
+    },
+    {
+      "dia": "domingo",
+      "franja": "mañana",
+      "reservas": 81,
+      "tasa_fallo_pct": 17.3
+    },
+    {
+      "dia": "domingo",
+      "franja": "tarde",
+      "reservas": 39,
+      "tasa_fallo_pct": 12.8
+    }
+  ]
+}
